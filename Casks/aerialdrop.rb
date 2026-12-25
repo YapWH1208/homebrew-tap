@@ -1,9 +1,9 @@
 cask "aerialdrop" do
   # BEGIN GENERATED COMPATIBILITY
   on_tahoe :or_newer do
-    version "1.1.12"
-    sha256 "d0d8513999fd10962f67f035c81e82d31325ca263e26c4aef31b57f4cb7f348b"
-    url "https://github.com/YapWH1208/AerialDrop/releases/download/v1.1.12/AerialDrop-1.1.12-macOS.zip"
+    version "1.1.13"
+    sha256 "b722b7bcdbdc46967bb7280237b616c0c312c2bd4cd9220451d3b8665839fb06"
+    url "https://github.com/YapWH1208/AerialDrop/releases/download/v1.1.13/AerialDrop-1.1.13-macOS.zip"
   end
 
   depends_on macos: :tahoe
